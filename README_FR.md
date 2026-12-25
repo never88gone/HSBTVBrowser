@@ -1,7 +1,9 @@
 # Navigateur Tanghulu (Tanghulu Browser)
 
-[![TestFlight](https://img.shields.io/badge/TestFlight-Disponible-blue?logo=apple&logoColor=white)](https://testflight.apple.com/join/WpRhUUyp)
-[![Platform](https://img.shields.io/badge/Plateforme-tvOS-lightgrey?logo=apple)](https://developer.apple.com/tvos/)
+[![TestFlight Tanghulu Browser](https://img.shields.io/badge/TestFlight-Tanghulu%20Browser%20%28Moteur%20Maison%29-FF6B35?logo=apple&logoColor=white)](https://testflight.apple.com/join/8Q5QZA5s)
+[![TestFlight Moteur Système](https://img.shields.io/badge/TestFlight-Édition%20Moteur%20Système-blue?logo=apple&logoColor=white)](https://testflight.apple.com/join/WpRhUUyp)
+[![TestFlight Télécommande](https://img.shields.io/badge/TestFlight-Télécommande%20%28iOS%2FWatch%29-green?logo=apple&logoColor=white)](https://testflight.apple.com/join/uZz9NZz4)
+[![Platform](https://img.shields.io/badge/Plateforme-tvOS%20%7C%20Android%20TV-lightgrey?logo=apple)](https://developer.apple.com/tvos/)
 [![License](https://img.shields.io/badge/Licence-Source%20Fermée-red)](https://github.com/never88gone/HSBTVBrowser)
 [![Telegram](https://img.shields.io/badge/Telegram-Rejoindre-blue?logo=telegram)](https://t.me/tanghulutvos)
 
@@ -35,9 +37,17 @@ We are moving fast to expand Tanghulu Browser's boundaries, including deep LLM i
 
 ---
 
-## URL TestFlight
+## URLs TestFlight
 
-<https://testflight.apple.com/join/WpRhUUyp>
+Deux éditions TestFlight du navigateur tvOS ainsi que l'application télécommande compagnon sont actuellement disponibles :
+
+| Application | URL TestFlight | Moteur | Différences et cas d'usage |
+| :--- | :--- | :--- | :--- |
+| **糖葫芦Browser** (Recommandé) | <https://testflight.apple.com/join/8Q5QZA5s> | **Moteur maison (propriétaire)** | Basé sur notre moteur de navigateur développé en interne avec prise en charge de MSE et WASM. Permet de lire **iQIYI, CCTV Live, Migu Video** et d'autres sites de streaming MSE directement sur Apple TV. Plus complet, mais taille d'application et consommation mémoire plus élevées. |
+| **糖葫芦浏览器** | <https://testflight.apple.com/join/WpRhUUyp> | **Moteur web système** | Utilise le moteur web intégré à tvOS. Léger, faible empreinte mémoire et large compatibilité `tvOS 15.6+`. Idéal pour **Douyin, Tencent Video, Youku, Bilibili, TikTok, YouTube**, etc., mais ne peut pas lire les flux MSE en raison des limitations de tvOS. |
+| **Télécommande Tanghulu** (Compagnon) | <https://testflight.apple.com/join/uZz9NZz4> | Compagnon iOS / Watch | Scannez le code QR sur la TV pour appairer (compatible avec les navigateurs tvOS et Android TV). Offre un pavé tactile multi-touch façon MacBook, la synchronisation de la progression et la traduction IA ([Dépôt open source](https://github.com/never88gone/HSBRemoteBrowserTV)). |
+
+> 💡 **Lequel choisir ?** Installez **糖葫芦Browser (Moteur maison)** si vous avez besoin de **CCTV Live, iQIYI, Migu Video** ou d'autres sites MSE ; conservez **糖葫芦浏览器 (Moteur système)** si vous privilégiez une faible consommation mémoire sur des appareils plus anciens. Les deux applications peuvent être installées côte à côte sur Apple TV.
 
 ## Instructions d'Utilisation
 
@@ -142,7 +152,7 @@ Rédigez des scripts pour implémenter la connexion automatique ou d'autres auto
 
 Bugs connus impossibles à résoudre à court terme :
 
-1. **Limitation de Lecture Vidéo MSE** : Les vidéos utilisant MSE (Media Source Extensions) sur les plateformes comme iQiyi, Douyin Live ne peuvent être lues en raison des restrictions système de tvOS
+1. **Limitation de Lecture Vidéo MSE (édition moteur système uniquement)** : Les vidéos utilisant MSE (Media Source Extensions) sur les plateformes comme iQIYI, CCTV Live, Migu Video ne peuvent être lues sur **糖葫芦浏览器** (moteur système) en raison des restrictions de tvOS ; **veuillez utiliser 糖葫芦Browser (moteur maison)** (<https://testflight.apple.com/join/8Q5QZA5s>)
 2. **Limitations des Iframe** : Certaines pages avec des iframes intégrés peuvent ne pas fonctionner
 3. **Conflit de Contrôle de Lecture** : Lorsqu'une vidéo est lue, le bouton Lecture/Pause est intercepté par le système et nécessite une pause manuelle avant toute autre action
 

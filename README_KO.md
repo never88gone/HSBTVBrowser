@@ -1,7 +1,9 @@
 # 탕후루 브라우저 (Tanghulu Browser)
 
-[![TestFlight](https://img.shields.io/badge/TestFlight-이용가능-blue?logo=apple&logoColor=white)](https://testflight.apple.com/join/WpRhUUyp)
-[![Platform](https://img.shields.io/badge/플랫폼-tvOS-lightgrey?logo=apple)](https://developer.apple.com/tvos/)
+[![TestFlight 糖葫芦Browser](https://img.shields.io/badge/TestFlight-糖葫芦Browser_%28자체%20엔진%29-FF6B35?logo=apple&logoColor=white)](https://testflight.apple.com/join/8Q5QZA5s)
+[![TestFlight 糖葫芦浏览器](https://img.shields.io/badge/TestFlight-糖葫芦浏览器_%28시스템%20엔진%29-blue?logo=apple&logoColor=white)](https://testflight.apple.com/join/WpRhUUyp)
+[![TestFlight 탕후루 리모컨](https://img.shields.io/badge/TestFlight-리모컨_%28iOS%2FWatch%29-green?logo=apple&logoColor=white)](https://testflight.apple.com/join/uZz9NZz4)
+[![Platform](https://img.shields.io/badge/플랫폼-tvOS%20%7C%20Android%20TV-lightgrey?logo=apple)](https://developer.apple.com/tvos/)
 [![License](https://img.shields.io/badge/라이선스-클로즈드%20소스-red)](https://github.com/never88gone/HSBTVBrowser)
 [![Telegram](https://img.shields.io/badge/Telegram-그룹%20참여-blue?logo=telegram)](https://t.me/tanghulutvos)
 
@@ -37,7 +39,15 @@
 
 ## TestFlight URL
 
-<https://testflight.apple.com/join/WpRhUUyp>
+현재 두 가지 tvOS 브라우저 TestFlight 버전과 연동 리모컨 앱을 제공하고 있습니다:
+
+| 앱 이름 | TestFlight URL | 엔진 유형 | 주요 차이점 및 추천 용도 |
+| :--- | :--- | :--- | :--- |
+| **糖葫芦Browser** (추천) | <https://testflight.apple.com/join/8Q5QZA5s> | **자체 개발 브라우저 엔진** | 자체 개발한 브라우저 엔진을 탑재하여 MSE 및 WASM을 지원합니다. Apple TV에서 **iQIYI, CCTV 라이브, Migu Video** 등 MSE 기반 스트리밍 사이트를 직접 재생할 수 있습니다. 기능이 풍부하지만 앱 용량과 메모리 사용량이 상대적으로 높습니다. |
+| **糖葫芦浏览器** | <https://testflight.apple.com/join/WpRhUUyp> | **시스템 웹 엔진** | tvOS 기본 내장 웹 엔진을 사용합니다. 가볍고 메모리 사용량이 적으며 `tvOS 15.6+`를 폭넓게 지원합니다. **Douyin, Tencent Video, Youku, Bilibili, TikTok, YouTube** 등 비 MSE 사이트에 적합하지만, 시스템 제한으로 MSE 영상은 재생할 수 없습니다. |
+| **탕후루 리모컨** (연동 앱) | <https://testflight.apple.com/join/uZz9NZz4> | iOS / Watch 컴패니언 | TV의 QR 코드를 스캔하여 페어링합니다(tvOS 및 Android TV 브라우저 동시 지원). MacBook 스타일 멀티터치 트랙패드, 재생 진행률 동기화 및 AI 번역 연동을 제공합니다([오픈소스 저장소](https://github.com/never88gone/HSBRemoteBrowserTV)). |
+
+> 💡 **선택 가이드**: **CCTV 라이브, iQIYI, Migu Video** 등 MSE 기반 영상을 시청하려면 **糖葫芦Browser(자체 엔진 버전)**를 설치하세요. 구형 기기나 더 가볍고 낮은 메모리 사용량을 원하시면 **糖葫芦浏览器(시스템 엔진 버전)**를 계속 사용하실 수 있습니다. 두 앱은 Apple TV에 동시에 설치할 수 있습니다.
 
 ## 조작 방법
 
@@ -142,7 +152,7 @@ Douyin을 예로 들면 홈 페이지를 통해 Douyin에 접속 할 수 있으�
 
 단기간에 해결할 수 없는 일부 버그가 존재합니다:
 
-1. **MSE 비디오 재생 제한**: iQiyi, Douyin Live 등 MSE (Media Source Extensions) 방식 비디오는 tvOS 제한으로 재생 불가
+1. **MSE 비디오 재생 제한(시스템 엔진 버전에만 해당)**: iQIYI, CCTV 라이브, Migu Video 등 MSE(Media Source Extensions) 방식 비디오는 tvOS 제한으로 시스템 엔진 버전인 **糖葫芦浏览器**에서 재생할 수 없습니다. **자체 엔진 버전인 糖葫芦Browser를 이용해 주세요**(<https://testflight.apple.com/join/8Q5QZA5s>)
 2. **Iframe 작동 제한**: iframe이 사용된 경우 일부 페이지가 정상 작동하지 않을 수 있음
 3. **재생 충돌 버그**: 영상이 재생중일때 재생/일시정지 버튼은 시스템 인터셉트 발생
 

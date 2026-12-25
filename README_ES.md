@@ -1,7 +1,9 @@
 # Navegador Tanghulu (Tanghulu Browser)
 
-[![TestFlight](https://img.shields.io/badge/TestFlight-Disponible-blue?logo=apple&logoColor=white)](https://testflight.apple.com/join/WpRhUUyp)
-[![Platform](https://img.shields.io/badge/Plataforma-tvOS-lightgrey?logo=apple)](https://developer.apple.com/tvos/)
+[![TestFlight Tanghulu Browser](https://img.shields.io/badge/TestFlight-Tanghulu%20Browser%20%28Motor%20Propio%29-FF6B35?logo=apple&logoColor=white)](https://testflight.apple.com/join/8Q5QZA5s)
+[![TestFlight Motor del Sistema](https://img.shields.io/badge/TestFlight-Motor%20del%20Sistema-blue?logo=apple&logoColor=white)](https://testflight.apple.com/join/WpRhUUyp)
+[![TestFlight Control Remoto](https://img.shields.io/badge/TestFlight-Control%20Remoto%20%28iOS%2FWatch%29-green?logo=apple&logoColor=white)](https://testflight.apple.com/join/uZz9NZz4)
+[![Platform](https://img.shields.io/badge/Plataforma-tvOS%20%7C%20Android%20TV-lightgrey?logo=apple)](https://developer.apple.com/tvos/)
 [![License](https://img.shields.io/badge/Licencia-Código%20Cerrado-red)](https://github.com/never88gone/HSBTVBrowser)
 [![Telegram](https://img.shields.io/badge/Telegram-Unirse-blue?logo=telegram)](https://t.me/tanghulutvos)
 
@@ -35,9 +37,17 @@ Estamos avanzando rápidamente para expandir las fronteras de Tanghulu Browser, 
 
 ---
 
-## URL de TestFlight
+## URLs de TestFlight
 
-<https://testflight.apple.com/join/WpRhUUyp>
+Actualmente están disponibles dos ediciones TestFlight del navegador para tvOS y la aplicación complementaria de control remoto:
+
+| Aplicación | URL de TestFlight | Motor | Diferencias y uso recomendado |
+| :--- | :--- | :--- | :--- |
+| **糖葫芦Browser** (Recomendado) | <https://testflight.apple.com/join/8Q5QZA5s> | **Motor propio** | Impulsado por nuestro motor de navegador propio con soporte para MSE y WASM. Permite reproducir **iQIYI, CCTV en vivo, Migu Video** y otros sitios de streaming MSE directamente en Apple TV. Más potente, aunque con un mayor tamaño de app y consumo de memoria. |
+| **糖葫芦浏览器** | <https://testflight.apple.com/join/WpRhUUyp> | **Motor web del sistema** | Utiliza el motor web integrado de tvOS. Ligero, bajo consumo de memoria y amplia compatibilidad con `tvOS 15.6+`. Ideal para **Douyin, Tencent Video, Youku, Bilibili, TikTok, YouTube**, etc., pero no puede reproducir flujos MSE debido a las limitaciones de tvOS. |
+| **Control Remoto Tanghulu** (Complemento) | <https://testflight.apple.com/join/uZz9NZz4> | Complemento iOS / Watch | Escanea el código QR del televisor para emparejar (compatible con navegadores tvOS y Android TV). Incluye panel táctil multitáctil estilo MacBook, sincronización de progreso y traducción IA ([Repositorio de código abierto](https://github.com/never88gone/HSBRemoteBrowserTV)). |
+
+> 💡 **¿Cuál elegir?** Instala **糖葫芦Browser (Motor propio)** si necesitas ver **CCTV en vivo, iQIYI, Migu Video** u otros sitios MSE; mantén **糖葫芦浏览器 (Motor del sistema)** si prefieres un menor consumo de memoria en dispositivos más antiguos. Ambas aplicaciones pueden instalarse juntas en Apple TV.
 
 ## Instrucciones de Uso
 
@@ -140,7 +150,7 @@ Para cosas como auto-logins y rutinas pesadas, automatízalo de una sola vez.
 
 ## Problemas Conocidos
 
-1. **Limitaciones MSE Video**: Fallará en algunos de ellos al estar limitados por tvOS
+1. **Limitaciones MSE Video (solo edición motor del sistema)**: Los videos que usan MSE (como iQIYI, CCTV en vivo o Migu Video) no se reproducen en **糖葫芦浏览器** debido a las restricciones de tvOS; **cambia a 糖葫芦Browser con motor propio** (<https://testflight.apple.com/join/8Q5QZA5s>)
 2. **Iframe**: Las interfaces dentro del embed podrían tener fallos aleatorios
 3. **Conflictos Reproducción**: El control principal intercepta esto
 

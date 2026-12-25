@@ -1,7 +1,9 @@
 # 糖葫芦浏览器 (Tanghulu Browser)
 
-[![TestFlight](https://img.shields.io/badge/TestFlight-可用-blue?logo=apple&logoColor=white)](https://testflight.apple.com/join/WpRhUUyp)
-[![Platform](https://img.shields.io/badge/平台-tvOS-lightgrey?logo=apple)](https://developer.apple.com/tvos/)
+[![TestFlight 糖葫芦Browser](https://img.shields.io/badge/TestFlight-糖葫芦Browser_(自研内核)-FF6B35?logo=apple&logoColor=white)](https://testflight.apple.com/join/8Q5QZA5s)
+[![TestFlight 糖葫芦浏览器](https://img.shields.io/badge/TestFlight-糖葫芦浏览器_(系统内核)-blue?logo=apple&logoColor=white)](https://testflight.apple.com/join/WpRhUUyp)
+[![TestFlight 糖葫芦遥控器](https://img.shields.io/badge/TestFlight-糖葫芦遥控器_(iOS%2FWatch)-green?logo=apple&logoColor=white)](https://testflight.apple.com/join/uZz9NZz4)
+[![Platform](https://img.shields.io/badge/平台-tvOS%20%7C%20Android%20TV-lightgrey?logo=apple)](https://developer.apple.com/tvos/)
 [![License](https://img.shields.io/badge/协议-闭源-red)](https://github.com/never88gone/HSBTVBrowser)
 [![Telegram](https://img.shields.io/badge/Telegram-加入群组-blue?logo=telegram)](https://t.me/tanghulutvos)
 
@@ -36,7 +38,15 @@
 
 ## TestFlight 地址
 
-https://testflight.apple.com/join/WpRhUUyp
+目前提供两个 tvOS 浏览器测试版本以及配套的手机/手表遥控器，可根据需求选择安装：
+
+| 应用名称 | TestFlight 地址 | 内核类型 | 主要区别与适用场景 |
+| :--- | :--- | :--- | :--- |
+| **糖葫芦Browser**（推荐） | https://testflight.apple.com/join/8Q5QZA5s | **自研浏览器内核** | 采用自研的浏览器内核，支持 MSE 媒体扩展与 WASM 等现代网页特性，可直接播放 **爱奇艺、CCTV 央视网直播、咪咕视频** 等 MSE 站点；功能更全面，但安装包与内存占用相对更高。 |
+| **糖葫芦浏览器** | https://testflight.apple.com/join/WpRhUUyp | **系统浏览器内核** | 使用 tvOS 系统内置内核，体积轻量、内存占用低、兼容 `tvOS 15.6+`；适合日常浏览 **抖音、腾讯视频、优酷、Bilibili、TikTok、YouTube** 等非 MSE 站点，受系统限制无法直接播放 MSE 视频。 |
+| **糖葫芦遥控器**（配套） | https://testflight.apple.com/join/uZz9NZz4 | iOS / Watch 伴侣 | 扫码即可配对连接电视端（同时支持 tvOS 与 Android TV 浏览器），提供 MacBook 式多指触控板、播放进度同步与 AI 翻译协同（[开源仓库](https://github.com/never88gone/HSBRemoteBrowserTV)）。 |
+
+> 💡 **如何选择**：如果需要看 **CCTV 央视网直播、爱奇艺、咪咕视频** 等网页视频，请优先安装 **糖葫芦Browser（自研内核版）**；如果设备较老或希望更省内存、更稳定轻量，可继续使用 **糖葫芦浏览器（系统内核版）**。两个版本可以同时安装在 Apple TV 上。
 
 ## 操作说明
 
@@ -141,7 +151,7 @@ App 的相关设置会显示在这里。
 
 目前已知短期无法解决的 Bug：
 
-1. **MSE 视频播放限制**：爱奇艺、抖音直播、咪咕视频等使用 MSE（Media Source Extensions）播放的视频，由于 tvOS 系统限制，目前无法播放，短期内难以解决
+1. **MSE 视频播放限制（仅系统内核版）**：原系统内核版【糖葫芦浏览器】受 tvOS 系统限制无法直接播放爱奇艺、CCTV 央视网直播、咪咕视频等使用 MSE（Media Source Extensions）的视频；**请改用自研内核版【糖葫芦Browser】**（<https://testflight.apple.com/join/8Q5QZA5s>）
 2. **Iframe 操作限制**：部分使用 iframe 内嵌的页面可能无法正常操作
 3. **播放控制冲突**：当页面正在播放视频时，Play/Pause 按键会被系统拦截，需要先暂停视频才能使用其他功能
 

@@ -1,7 +1,9 @@
 # 糖葫芦ブラウザ (Tanghulu Browser)
 
-[![TestFlight](https://img.shields.io/badge/TestFlight-利用可能-blue?logo=apple&logoColor=white)](https://testflight.apple.com/join/WpRhUUyp)
-[![Platform](https://img.shields.io/badge/プラットフォーム-tvOS-lightgrey?logo=apple)](https://developer.apple.com/tvos/)
+[![TestFlight 糖葫芦Browser](https://img.shields.io/badge/TestFlight-糖葫芦Browser_%28独自エンジン%29-FF6B35?logo=apple&logoColor=white)](https://testflight.apple.com/join/8Q5QZA5s)
+[![TestFlight 糖葫芦浏览器](https://img.shields.io/badge/TestFlight-糖葫芦浏览器_%28システムエンジン%29-blue?logo=apple&logoColor=white)](https://testflight.apple.com/join/WpRhUUyp)
+[![TestFlight 糖葫芦リモコン](https://img.shields.io/badge/TestFlight-リモコン_%28iOS%2FWatch%29-green?logo=apple&logoColor=white)](https://testflight.apple.com/join/uZz9NZz4)
+[![Platform](https://img.shields.io/badge/プラットフォーム-tvOS%20%7C%20Android%20TV-lightgrey?logo=apple)](https://developer.apple.com/tvos/)
 [![License](https://img.shields.io/badge/ライセンス-クローズドソース-red)](https://github.com/never88gone/HSBTVBrowser)
 [![Telegram](https://img.shields.io/badge/Telegram-参加する-blue?logo=telegram)](https://t.me/tanghulutvos)
 
@@ -37,7 +39,15 @@
 
 ## TestFlight URL
 
-<https://testflight.apple.com/join/WpRhUUyp>
+現在、2種類の tvOS ブラウザ TestFlight 版およびコンパニオンリモコンアプリを公開しています：
+
+| アプリ名 | TestFlight URL | エンジン種別 | 主な違いと推奨用途 |
+| :--- | :--- | :--- | :--- |
+| **糖葫芦Browser**（推奨） | <https://testflight.apple.com/join/8Q5QZA5s> | **自社開発ブラウザエンジン** | 自社開発のブラウザエンジンを採用し、MSE・WASM などの最新 Web 機能に対応。Apple TV 上で **iQIYI、CCTV ライブ、Migu Video** などの MSE 動画サイトを直接再生できます。高機能ですが、アプリサイズとメモリ使用量はやや大きくなります。 |
+| **糖葫芦浏览器** | <https://testflight.apple.com/join/WpRhUUyp> | **システム Web エンジン** | tvOS 標準のシステムエンジンを使用。軽量・低メモリ消費で `tvOS 15.6+` に幅広く対応しています。**Douyin、Tencent Video、Youku、Bilibili、TikTok、YouTube** などの非 MSE サイトに最適ですが、システムの制限により MSE 動画は再生できません。 |
+| **糖葫芦リモコン**（コンパニオン） | <https://testflight.apple.com/join/uZz9NZz4> | iOS / Watch コンパニオン | TV 側の QR コードをスキャンしてペアリング（tvOS・Android TV 両対応）。MacBook 風マルチタッチトラックパッド、再生進捗同期、AI 翻訳連携に対応しています（[オープンソースリポジトリ](https://github.com/never88gone/HSBRemoteBrowserTV)）。 |
+
+> 💡 **どちらを選ぶべきか**：**CCTV ライブ、iQIYI、Migu Video** などの MSE 動画サイトを視聴する場合は **糖葫芦Browser（自社開発エンジン版）** を、古い端末や低メモリ・軽量な動作を重視する場合は **糖葫芦浏览器（システムエンジン版）** をご利用ください。両アプリは Apple TV に同時インストール可能です。
 
 ## 操作方法
 
@@ -142,7 +152,7 @@ Webサイト設定では、以下のタイミングでスクリプトが実行�
 
 短期的に解決できないバグ：
 
-1. **MSEによるビデオ再生制限**: iQiyi、Douyin Live、MiguビデオなどのMSE（メディアソース拡張機能）を使用するビデオは、システムの制限により再生できません。
+1. **MSEによるビデオ再生制限（システムエンジン版のみ）**: iQIYI、CCTV ライブ、Migu Video などの MSE（メディアソース拡張機能）を使用するビデオは、システム制限によりシステムエンジン版の **糖葫芦浏览器** では再生できません。**自社開発エンジン版の 糖葫芦Browser をご利用ください**（<https://testflight.apple.com/join/8Q5QZA5s>）。
 2. **Iframe操作制限**: 埋め込まれたiframeのページの一部が動作しない場合があります。
 3. **再生制御の競合**: 動画再生時は、再生/一時停止ボタンがシステムにインターセプトされます。
 

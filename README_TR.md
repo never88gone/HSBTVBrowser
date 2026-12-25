@@ -1,7 +1,9 @@
 # Tanghulu Tarayıcı (Tanghulu Browser)
 
-[![TestFlight](https://img.shields.io/badge/TestFlight-Mevcut-blue?logo=apple&logoColor=white)](https://testflight.apple.com/join/WpRhUUyp)
-[![Platform](https://img.shields.io/badge/Platform-tvOS-lightgrey?logo=apple)](https://developer.apple.com/tvos/)
+[![TestFlight Tanghulu Browser](https://img.shields.io/badge/TestFlight-Tanghulu%20Browser%20%28Özel%20Motor%29-FF6B35?logo=apple&logoColor=white)](https://testflight.apple.com/join/8Q5QZA5s)
+[![TestFlight Sistem Motoru](https://img.shields.io/badge/TestFlight-Sistem%20Motoru%20Sürümü-blue?logo=apple&logoColor=white)](https://testflight.apple.com/join/WpRhUUyp)
+[![TestFlight Kumanda](https://img.shields.io/badge/TestFlight-Kumanda%20%28iOS%2FWatch%29-green?logo=apple&logoColor=white)](https://testflight.apple.com/join/uZz9NZz4)
+[![Platform](https://img.shields.io/badge/Platform-tvOS%20%7C%20Android%20TV-lightgrey?logo=apple)](https://developer.apple.com/tvos/)
 [![License](https://img.shields.io/badge/Lisans-Kapalı%20Kaynak-red)](https://github.com/never88gone/HSBTVBrowser)
 [![Telegram](https://img.shields.io/badge/Telegram-Gruba%20Katıl-blue?logo=telegram)](https://t.me/tanghulutvos)
 
@@ -35,9 +37,17 @@ Derin LLM entegrasyonları, cihaz içi yapay zeka uzaktan sinerjisi ve yeni nesi
 
 ---
 
-## TestFlight URL
+## TestFlight Bağlantıları
 
-<https://testflight.apple.com/join/WpRhUUyp>
+Şu anda iki tvOS tarayıcı TestFlight sürümü ve yardımcı kumanda uygulaması mevcuttur:
+
+| Uygulama | TestFlight Bağlantısı | Motor | Farklar ve Kullanım Alanları |
+| :--- | :--- | :--- | :--- |
+| **糖葫芦Browser** (Önerilen) | <https://testflight.apple.com/join/8Q5QZA5s> | **Kendi Geliştirdiğimiz Özel Motor** | MSE ve WASM destekli kendi geliştirdiğimiz tarayıcı motoruyla çalışır. Apple TV'de **iQIYI, CCTV Canlı, Migu Video** ve diğer MSE tabanlı video sitelerini doğrudan oynatabilir. Daha güçlüdür, ancak uygulama boyutu ve bellek kullanımı daha yüksektir. |
+| **糖葫芦浏览器** | <https://testflight.apple.com/join/WpRhUUyp> | **Sistem Web Motoru** | tvOS'un yerleşik sistem web motorunu kullanır. Hafiftir, düşük bellek kullanır ve `tvOS 15.6+` ile geniş uyumluluk sunar. **Douyin, Tencent Video, Youku, Bilibili, TikTok, YouTube** gibi MSE olmayan siteler için idealdir; tvOS sistem kısıtlamaları nedeniyle MSE videolarını oynatamaz. |
+| **Tanghulu Kumanda** (Yardımcı) | <https://testflight.apple.com/join/uZz9NZz4> | iOS / Watch Yardımcı | TV'deki QR kodu tarayarak eşleştirin (hem tvOS hem de Android TV tarayıcılarını destekler). MacBook tarzı çoklu dokunmatik yüzey, oynatma ilerleme senkronizasyonu ve yapay zeka çeviri desteği sunar ([Açık Kaynak Depo](https://github.com/never88gone/HSBRemoteBrowserTV)). |
+
+> 💡 **Hangisini seçmeliyim?** **CCTV Canlı, iQIYI, Migu Video** veya diğer MSE video sitelerini izlemek için **糖葫芦Browser (Özel Motor)** sürümünü yükleyin; daha eski cihazlarda daha düşük bellek tüketimi istiyorsanız **糖葫芦浏览器 (Sistem Motoru)** sürümünü tercih edebilirsiniz. Her iki uygulama Apple TV'ye yan yana kurulabilir.
 
 ## Kullanım Talimatları
 
@@ -142,7 +152,7 @@ Otomatik oturum açma, otomatik tıklama ve diğer işlemleri uygulamak için ko
 
 Kısa vadede çözülemeyen bilinen hatalar:
 
-1. **MSE Video Oynatma Sınırlaması**: iQiyi, Douyin Live, Migu Video vb. platformlarda MSE (Media Source Extensions) kullanan videolar, tvOS sistem kısıtlamaları nedeniyle oynatılamaz ve kısa vadede çözülemez
+1. **MSE Video Oynatma Sınırlaması (Yalnızca Sistem Motoru Sürümü)**: iQIYI, CCTV Canlı, Migu Video vb. platformlarda MSE (Media Source Extensions) kullanan videolar, tvOS sistem kısıtlamaları nedeniyle sistem motorlu **糖葫芦浏览器** sürümünde oynatılamaz; **lütfen özel motorlu 糖葫芦Browser sürümüne geçin** (<https://testflight.apple.com/join/8Q5QZA5s>)
 2. **Iframe İşlem Sınırlaması**: Gömülü iframe'lere sahip bazı sayfalar çalıştırılamayabilir
 3. **Oynatma Kontrolü Çatışması**: Sayfada bir video oynatılırken, Oynat/Duraklat düğmesi sistem tarafından yakalanır ve diğer işlevleri kullanmadan önce videoyu duraklatmayı gerektirir
 
