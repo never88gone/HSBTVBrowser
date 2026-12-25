@@ -1,9 +1,9 @@
 #### 目前已知的几个问题，暂时不知道怎么解决（如果有了解的朋友也可以给点思路 😁）
 
-1. 爱奇艺、CCTV 央视网直播、咪咕视频等使用 MSE 播放的视频，在原系统内核版【糖葫芦浏览器】(<https://testflight.apple.com/join/WpRhUUyp>) 上因 tvOS 系统限制仍无法播放；现已推出采用**自研浏览器内核**的【糖葫芦Browser】(<https://testflight.apple.com/join/8Q5QZA5s>)，可直接播放此类 MSE 视频。
-2. 如果页面是 iframe 内嵌的，有些内嵌的 iframe 无法操作。
-3. 有些网页的按钮事件不一样，需要用户手动设置为触控模式才能点击。
-4. 页面正在播放视频的时候，playpause 按键被系统拦截了，需要先暂停视频。
+1. 有些网页的按钮事件不一样，需要用户手动设置为触控模式或强力点击/原生点击模式才能点击。
+2. 页面正在播放视频的时候，playpause 按键被系统拦截了，需要先暂停视频（也可使用手机端【糖葫芦遥控器】辅助操作）。
+
+> 说明：此前记录的 **MSE 视频播放限制** 已在自研内核版【糖葫芦Browser】(<https://testflight.apple.com/join/8Q5QZA5s>) 中解决（系统内核版【糖葫芦浏览器】受 tvOS 限制仍不支持 MSE）；常规 **iframe 操作限制** 也已通过强力点击/原生点击模式穿透及长按新窗口打开解决（仅个别严格沙箱隔离的 `iframe` 可能受限）。
 
 #### 2026-12-25
 1. 发布全新 **糖葫芦Browser（自研内核版）** TestFlight：<https://testflight.apple.com/join/8Q5QZA5s>。采用**自研的浏览器内核**，支持 MSE 媒体扩展与 WASM，可在 Apple TV 上直接播放爱奇艺、CCTV 央视网直播、咪咕视频等站点；原系统内核版 **糖葫芦浏览器** TestFlight 仍保留维护：<https://testflight.apple.com/join/WpRhUUyp>（轻量低内存占用，两者可共存）。

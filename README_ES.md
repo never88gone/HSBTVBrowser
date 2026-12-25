@@ -150,9 +150,9 @@ Para cosas como auto-logins y rutinas pesadas, automatízalo de una sola vez.
 
 ## Problemas Conocidos
 
-1. **Limitaciones MSE Video (solo edición motor del sistema)**: Los videos que usan MSE (como iQIYI, CCTV en vivo o Migu Video) no se reproducen en **糖葫芦浏览器** debido a las restricciones de tvOS; **cambia a 糖葫芦Browser con motor propio** (<https://testflight.apple.com/join/8Q5QZA5s>)
-2. **Iframe**: Las interfaces dentro del embed podrían tener fallos aleatorios
-3. **Conflictos Reproducción**: El control principal intercepta esto
+1. **Conflictos Reproducción**: Cuando se reproduce un video, el sistema intercepta el botón Reproducir/Pausar (también puedes usar la app complementaria **Control Remoto Tanghulu**).
+
+> 💡 **Consejo**: La limitación MSE de la edición con motor del sistema ya está resuelta en **糖葫芦Browser** con motor propio (<https://testflight.apple.com/join/8Q5QZA5s>). La mayoría de los `iframe` integrados también funcionan mediante los modos **Clic Forzado / Clic Nativo** (o pulsación larga en modo Clic para abrir en una ventana nueva). Si algún `iframe` estrictamente aislado no responde, prueba a cambiar de modo de clic o abrirlo en una ventana nueva.
 
 ## Notas Importantes
 

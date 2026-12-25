@@ -152,9 +152,9 @@ Rédigez des scripts pour implémenter la connexion automatique ou d'autres auto
 
 Bugs connus impossibles à résoudre à court terme :
 
-1. **Limitation de Lecture Vidéo MSE (édition moteur système uniquement)** : Les vidéos utilisant MSE (Media Source Extensions) sur les plateformes comme iQIYI, CCTV Live, Migu Video ne peuvent être lues sur **糖葫芦浏览器** (moteur système) en raison des restrictions de tvOS ; **veuillez utiliser 糖葫芦Browser (moteur maison)** (<https://testflight.apple.com/join/8Q5QZA5s>)
-2. **Limitations des Iframe** : Certaines pages avec des iframes intégrés peuvent ne pas fonctionner
-3. **Conflit de Contrôle de Lecture** : Lorsqu'une vidéo est lue, le bouton Lecture/Pause est intercepté par le système et nécessite une pause manuelle avant toute autre action
+1. **Conflit de Contrôle de Lecture** : Lorsqu'une vidéo est lue, le bouton Lecture/Pause est intercepté par le système et nécessite une pause manuelle avant toute autre action (vous pouvez également utiliser l'application **Télécommande Tanghulu**)
+
+> 💡 **Astuce** : La limitation MSE de l'édition moteur système a été résolue dans **糖葫芦Browser** (moteur maison : <https://testflight.apple.com/join/8Q5QZA5s>). Les `iframe` intégrés courants sont aussi pris en charge via les modes **Clic Forcé / Clic Natif** (ou appui long en mode Clic pour ouvrir dans une nouvelle fenêtre). En cas d'`iframe` strictement isolé, essayez de changer de mode de clic ou de l'ouvrir dans une nouvelle fenêtre.
 
 ## Notes Importantes
 

@@ -151,9 +151,9 @@ You can write scripts to implement automatic login, automatic clicking, and othe
 
 Currently known bugs that cannot be resolved in the short term:
 
-1. **MSE Video Playback Limitation (System Engine Edition only)**: Videos using MSE (Media Source Extensions) on platforms like iQIYI, CCTV Live, Migu Video, etc., cannot be played on the system-engine **糖葫芦浏览器** due to tvOS limitations; **please switch to the custom-engine 糖葫芦Browser** (<https://testflight.apple.com/join/8Q5QZA5s>)
-2. **Iframe Operation Limitation**: Some pages with embedded iframes may not be operable
-3. **Playback Control Conflict**: When a video is playing on the page, the Play/Pause button is intercepted by the system and requires pausing the video first before using other functions
+1. **Playback Control Conflict**: When a video is playing on the page, the Play/Pause button is intercepted by the system and requires pausing the video first before using other functions (you can also use the companion **Tanghulu Remote** app for easier control)
+
+> 💡 **Tip**: The MSE video playback limitation of the system-engine edition has been resolved in the custom-engine **糖葫芦Browser** (<https://testflight.apple.com/join/8Q5QZA5s>). Common embedded `iframe` interactions are also supported via **Force Click / Native Click** modes (or long-press in Click Mode to open in a new window). If a strictly sandboxed `iframe` still does not respond, try switching click modes or opening it in a new window.
 
 ## Important Notes
 
@@ -167,7 +167,7 @@ If the page displays a memory shortage error, here are the reasons and solutions
 2. Apple's memory is shared between RAM and VRAM. With modern TVs being 4K, VRAM consumes a significant amount of memory
 3. tvOS 26's fluid glass effect consumes a lot of memory
 4. The actual memory available to apps is very limited. Browsers are memory-intensive, especially when simulating a desktop environment. When webpages recognize the device as a desktop, memory usage becomes even more aggressive. This issue cannot be resolved in the short term
-5. This app uses the system's browser engine. The browser does not forcefully close other apps when consuming memory. If other apps consume too much memory, the system will close them, which requires manual user intervention
+5. Neither the system-engine **糖葫芦浏览器** nor the custom-engine **糖葫芦Browser** forcefully closes other background apps when consuming memory; if other apps take up too much memory, users need to close them manually. The custom-engine edition supports more modern web features and therefore uses more memory than the system-engine edition
 
 **Solutions:**
 

@@ -152,9 +152,9 @@ Otomatik oturum açma, otomatik tıklama ve diğer işlemleri uygulamak için ko
 
 Kısa vadede çözülemeyen bilinen hatalar:
 
-1. **MSE Video Oynatma Sınırlaması (Yalnızca Sistem Motoru Sürümü)**: iQIYI, CCTV Canlı, Migu Video vb. platformlarda MSE (Media Source Extensions) kullanan videolar, tvOS sistem kısıtlamaları nedeniyle sistem motorlu **糖葫芦浏览器** sürümünde oynatılamaz; **lütfen özel motorlu 糖葫芦Browser sürümüne geçin** (<https://testflight.apple.com/join/8Q5QZA5s>)
-2. **Iframe İşlem Sınırlaması**: Gömülü iframe'lere sahip bazı sayfalar çalıştırılamayabilir
-3. **Oynatma Kontrolü Çatışması**: Sayfada bir video oynatılırken, Oynat/Duraklat düğmesi sistem tarafından yakalanır ve diğer işlevleri kullanmadan önce videoyu duraklatmayı gerektirir
+1. **Oynatma Kontrolü Çatışması**: Sayfada bir video oynatılırken, Oynat/Duraklat düğmesi sistem tarafından yakalanır ve diğer işlevleri kullanmadan önce videoyu duraklatmayı gerektirir (yardımcı **Tanghulu Kumanda** uygulamasını da kullanabilirsiniz)
+
+> 💡 **İpucu**: Sistem motoru sürümündeki MSE video oynatma sınırlaması özel motorlu **糖葫芦Browser** (<https://testflight.apple.com/join/8Q5QZA5s>) sürümünde çözülmüştür. Yaygın gömülü `iframe` etkileşimleri de **Güçlü Tıklama / Yerel Tıklama** modlarıyla desteklenir (veya yeni pencerede açmak için Tıklama Modu'nda uzun basabilirsiniz). Sıkı korumalı bir `iframe` yanıt vermezse tıklama modunu değiştirmeyi veya yeni pencerede açmayı deneyin.
 
 ## Önemli Notlar
 
@@ -168,7 +168,7 @@ Sayfa bellek yetersizliği hatası gösteriyorsa, bunun nedenleri ve çözümler
 2. Apple'ın belleği RAM ve VRAM arasında paylaşılır. Modern TV'lerin 4K olmasıyla VRAM önemli miktarda bellek tüketir
 3. tvOS 26'nın akışkan cam efekti çok fazla bellek tüketir
 4. Uygulamalar için mevcut gerçek bellek çok sınırlıdır. Tarayıcılar, özellikle masaüstü ortamını simüle ederken bellek yoğundur. Web sayfaları cihazı bir masaüstü olarak algıladığında, bellek kullanımı daha da agresif hale gelir. Bu sorun kısa vadede çözülemez
-5. Bu uygulama sistemin tarayıcı motorunu kullanır. Tarayıcı bellek tüketirken diğer uygulamaları zorla kapatmaz. Diğer uygulamalar çok fazla bellek tüketirse, sistem onları kapatır ve bu da manuel kullanıcı müdahalesi gerektirir
+5. Hem sistem motorlu **糖葫芦浏览器** hem de özel motorlu **糖葫芦Browser**, bellek tüketirken diğer arka plan uygulamalarını zorla kapatmaz; diğer uygulamalar fazla bellek kullanıyorsa kullanıcıların bunları manuel olarak kapatması gerekir. Özel motor sürümü daha fazla modern web özelliği sunduğu için bellek kullanımı daha yüksektir
 
 **Çözümler:**
 
