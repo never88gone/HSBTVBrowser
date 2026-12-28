@@ -43,8 +43,8 @@ Derin LLM entegrasyonları, cihaz içi yapay zeka uzaktan sinerjisi ve yeni nesi
 
 | Uygulama | TestFlight Bağlantısı | Motor | Farklar ve Kullanım Alanları |
 | :--- | :--- | :--- | :--- |
-| **糖葫芦Browser** (Önerilen) | <https://testflight.apple.com/join/8Q5QZA5s> | **Kendi Geliştirdiğimiz Özel Motor** | MSE ve WASM destekli kendi geliştirdiğimiz tarayıcı motoruyla çalışır. Apple TV'de **iQIYI, CCTV Canlı, Migu Video** ve diğer MSE tabanlı video sitelerini doğrudan oynatabilir. Daha güçlüdür, ancak uygulama boyutu ve bellek kullanımı daha yüksektir. |
-| **糖葫芦浏览器** | <https://testflight.apple.com/join/WpRhUUyp> | **Sistem Web Motoru** | tvOS'un yerleşik sistem web motorunu kullanır. Hafiftir, düşük bellek kullanır ve `tvOS 15.6+` ile geniş uyumluluk sunar. **Douyin, Tencent Video, Youku, Bilibili, TikTok, YouTube** gibi MSE olmayan siteler için idealdir; tvOS sistem kısıtlamaları nedeniyle MSE videolarını oynatamaz. |
+| **糖葫芦Browser** (Önerilen) | <https://testflight.apple.com/join/8Q5QZA5s> | **Kendi Geliştirdiğimiz Özel Motor** | MSE ve WASM destekli kendi geliştirdiğimiz tarayıcı motoruyla çalışır. Apple TV'de **iQIYI, CCTV Canlı, Migu Video** ve diğer MSE tabanlı video sitelerini doğrudan oynatabilir. Daha güçlüdür, ancak uygulama boyutu ve bellek kullanımı daha yüksektir (**bellek sınırı aşılırsa uygulama doğrudan çöker**). |
+| **糖葫芦浏览器** | <https://testflight.apple.com/join/WpRhUUyp> | **Sistem Web Motoru** | tvOS'un yerleşik sistem web motorunu kullanır. Hafiftir, düşük bellek kullanır ve `tvOS 15.6+` ile geniş uyumluluk sunar. **Douyin, Tencent Video, Youku, Bilibili, TikTok, YouTube** gibi MSE olmayan siteler için idealdir (**bellek sınırı aşılırsa genellikle beyaz ekran veya otomatik yenileme görülür**); tvOS sistem kısıtlamaları nedeniyle MSE videolarını oynatamaz. |
 | **Tanghulu Kumanda** (Yardımcı) | <https://testflight.apple.com/join/uZz9NZz4> | iOS / Watch Yardımcı | TV'deki QR kodu tarayarak eşleştirin (hem tvOS hem de Android TV tarayıcılarını destekler). MacBook tarzı çoklu dokunmatik yüzey, oynatma ilerleme senkronizasyonu ve yapay zeka çeviri desteği sunar ([Açık Kaynak Depo](https://github.com/never88gone/HSBRemoteBrowserTV)). |
 
 > 💡 **Hangisini seçmeliyim?** **CCTV Canlı, iQIYI, Migu Video** veya diğer MSE video sitelerini izlemek için **糖葫芦Browser (Özel Motor)** sürümünü yükleyin; daha eski cihazlarda daha düşük bellek tüketimi istiyorsanız **糖葫芦浏览器 (Sistem Motoru)** sürümünü tercih edebilirsiniz. Her iki uygulama Apple TV'ye yan yana kurulabilir.
@@ -160,14 +160,17 @@ Kısa vadede çözülemeyen bilinen hatalar:
 
 ### Bellek Yetersizliği Sorunları
 
-Sayfa bellek yetersizliği hatası gösteriyorsa, bunun nedenleri ve çözümleri:
+tvOS bellek sınırı aşıldığında davranış motora göre değişir:
+
+- **糖葫芦Browser (Özel Motor)**: Uygulamanın ana sürecinde çalıştığı için bellek sınırı aşıldığında **uygulama doğrudan çöker (kapanır)**.
+- **糖葫芦浏览器 (Sistem Motoru)**: Sayfa işleme ayrı bir süreçte çalıştığı için bellek dolduğunda genellikle **beyaz ekran veya sık yenileme** görülür.
 
 **Nedenler:**
 
 1. En son Apple TV'de sadece 4GB bellek vardır ve daha eski modellerde daha az bellek bulunur
 2. Apple'ın belleği RAM ve VRAM arasında paylaşılır. Modern TV'lerin 4K olmasıyla VRAM önemli miktarda bellek tüketir
 3. tvOS 26'nın akışkan cam efekti çok fazla bellek tüketir
-4. Uygulamalar için mevcut gerçek bellek çok sınırlıdır. Tarayıcılar, özellikle masaüstü ortamını simüle ederken bellek yoğundur. Web sayfaları cihazı bir masaüstü olarak algıladığında, bellek kullanımı daha da agresif hale gelir. Bu sorun kısa vadede çözülemez
+4. Uygulamalar için mevcut gerçek bellek çok sınırlıdır. Tarayıcılar, özellikle masaüstü ortamını simüle ederken bellek yoğundur. Web sayfaları cihazı bir masaüstü olarak algıladığında, bellek kullanımı daha da agresif hale gelir. Bu sorun kısa vadede tamamen çözülemez
 5. Hem sistem motorlu **糖葫芦浏览器** hem de özel motorlu **糖葫芦Browser**, bellek tüketirken diğer arka plan uygulamalarını zorla kapatmaz; diğer uygulamalar fazla bellek kullanıyorsa kullanıcıların bunları manuel olarak kapatması gerekir. Özel motor sürümü daha fazla modern web özelliği sunduğu için bellek kullanımı daha yüksektir
 
 **Çözümler:**
@@ -175,7 +178,8 @@ Sayfa bellek yetersizliği hatası gösteriyorsa, bunun nedenleri ve çözümler
 1. Diğer arka plan uygulamalarını kapatın
 2. Cihazı yeniden başlatın
 3. Apple TV için tvOS 26 ayarlarında dinamik cam efektini devre dışı bırakın
-4. Daha yeni bir Apple TV modeline yükseltin
+4. MSE olmayan sitelerde çökme yaşanırsa sistem motoruna geçin (**糖葫芦Browser** ayarlarında WebKit seçin veya **糖葫芦浏览器** kullanın)
+5. Daha yeni bir Apple TV modeline yükseltin
 
 ## Sürüm Notları
 

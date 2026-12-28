@@ -43,8 +43,8 @@ Actualmente están disponibles dos ediciones TestFlight del navegador para tvOS 
 
 | Aplicación | URL de TestFlight | Motor | Diferencias y uso recomendado |
 | :--- | :--- | :--- | :--- |
-| **糖葫芦Browser** (Recomendado) | <https://testflight.apple.com/join/8Q5QZA5s> | **Motor propio** | Impulsado por nuestro motor de navegador propio con soporte para MSE y WASM. Permite reproducir **iQIYI, CCTV en vivo, Migu Video** y otros sitios de streaming MSE directamente en Apple TV. Más potente, aunque con un mayor tamaño de app y consumo de memoria. |
-| **糖葫芦浏览器** | <https://testflight.apple.com/join/WpRhUUyp> | **Motor web del sistema** | Utiliza el motor web integrado de tvOS. Ligero, bajo consumo de memoria y amplia compatibilidad con `tvOS 15.6+`. Ideal para **Douyin, Tencent Video, Youku, Bilibili, TikTok, YouTube**, etc., pero no puede reproducir flujos MSE debido a las limitaciones de tvOS. |
+| **糖葫芦Browser** (Recomendado) | <https://testflight.apple.com/join/8Q5QZA5s> | **Motor propio** | Impulsado por nuestro motor de navegador propio con soporte para MSE y WASM. Permite reproducir **iQIYI, CCTV en vivo, Migu Video** y otros sitios de streaming MSE directamente en Apple TV. Más potente, aunque con un mayor tamaño de app y consumo de memoria (**se cierra inesperadamente si supera el límite de memoria**). |
+| **糖葫芦浏览器** | <https://testflight.apple.com/join/WpRhUUyp> | **Motor web del sistema** | Utiliza el motor web integrado de tvOS. Ligero, bajo consumo de memoria y amplia compatibilidad con `tvOS 15.6+`. Ideal para **Douyin, Tencent Video, Youku, Bilibili, TikTok, YouTube**, etc. (**muestra pantalla blanca o recarga si supera el límite de memoria**), pero no puede reproducir flujos MSE debido a las limitaciones de tvOS. |
 | **Control Remoto Tanghulu** (Complemento) | <https://testflight.apple.com/join/uZz9NZz4> | Complemento iOS / Watch | Escanea el código QR del televisor para emparejar (compatible con navegadores tvOS y Android TV). Incluye panel táctil multitáctil estilo MacBook, sincronización de progreso y traducción IA ([Repositorio de código abierto](https://github.com/never88gone/HSBRemoteBrowserTV)). |
 
 > 💡 **¿Cuál elegir?** Instala **糖葫芦Browser (Motor propio)** si necesitas ver **CCTV en vivo, iQIYI, Migu Video** u otros sitios MSE; mantén **糖葫芦浏览器 (Motor del sistema)** si prefieres un menor consumo de memoria en dispositivos más antiguos. Ambas aplicaciones pueden instalarse juntas en Apple TV.
@@ -158,7 +158,25 @@ Para cosas como auto-logins y rutinas pesadas, automatízalo de una sola vez.
 
 ### Sobre la Escasez de Memoria
 
-Fallos con problemas de RAM se deben a la limitación principal de los dispositivos y el renderizado 4K del software que abusan demasiado del cache del motor del browser de desktop. Para solventarlos mantén limpia las apps de detrás o usa los efectos gráficos más simples del sistema operativo tvOS 26.
+El comportamiento al superar el límite de memoria de tvOS varía según el motor:
+
+- **糖葫芦Browser (Motor propio)**: al ejecutarse en el proceso principal de la app, superar el límite de memoria **provoca el cierre inesperado (crash) de la aplicación**.
+- **糖葫芦浏览器 (Motor del sistema)**: el motor web del sistema renderiza en un proceso independiente, por lo que al agotar la memoria suele mostrarse **una pantalla en blanco o recargas frecuentes**.
+
+**Motivos:**
+
+1. Incluso el Apple TV más reciente solo dispone de 4 GB de memoria compartida entre RAM y VRAM (4K).
+2. Los efectos visuales de vidrio líquido de tvOS 26 consumen mucha memoria.
+3. Los navegadores, especialmente en modo escritorio, consumen gran cantidad de memoria. El motor propio utiliza más memoria que el motor del sistema por admitir más funciones web modernas.
+4. La app no cierra forzosamente otras aplicaciones en segundo plano.
+
+**Soluciones:**
+
+1. Cierra otras apps en segundo plano.
+2. Reinicia el dispositivo.
+3. Desactiva el efecto de vidrio dinámico en los ajustes de tvOS 26.
+4. Para sitios sin MSE, cambia al motor del sistema (WebKit en los ajustes de **糖葫芦Browser** o usa **糖葫芦浏览器**).
+5. Actualiza a un modelo más reciente de Apple TV.
 
 ## Registro de Cambios
 

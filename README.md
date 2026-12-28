@@ -42,8 +42,8 @@ Two tvOS browser TestFlight editions and the companion remote app are currently 
 
 | App | TestFlight URL | Engine | Differences & Best For |
 | :--- | :--- | :--- | :--- |
-| **糖葫芦Browser** (Recommended) | <https://testflight.apple.com/join/8Q5QZA5s> | **In-house Custom Engine** | Powered by our in-house custom browser engine with MSE & WASM support. Capable of playing **iQIYI, CCTV Live, Migu Video**, and other MSE-based streaming sites on Apple TV. More capable, with a larger app size and higher memory usage. |
-| **糖葫芦浏览器** | <https://testflight.apple.com/join/WpRhUUyp> | **System Web Engine** | Uses the built-in tvOS system web engine. Lightweight with lower memory footprint and broad `tvOS 15.6+` compatibility. Great for **Douyin, Tencent Video, Youku, Bilibili, TikTok, YouTube**, etc., but cannot play MSE streams due to tvOS system limitations. |
+| **糖葫芦Browser** (Recommended) | <https://testflight.apple.com/join/8Q5QZA5s> | **In-house Custom Engine** | Powered by our in-house custom browser engine with MSE & WASM support. Capable of playing **iQIYI, CCTV Live, Migu Video**, and other MSE-based streaming sites on Apple TV. More capable, with a larger app size and higher memory usage (**crashes directly if memory exceeds the system limit**). |
+| **糖葫芦浏览器** | <https://testflight.apple.com/join/WpRhUUyp> | **System Web Engine** | Uses the built-in tvOS system web engine. Lightweight with lower memory footprint and broad `tvOS 15.6+` compatibility. Great for **Douyin, Tencent Video, Youku, Bilibili, TikTok, YouTube**, etc. (**shows a white screen or reloads automatically if memory exceeds the limit**), but cannot play MSE streams due to tvOS system limitations. |
 | **Tanghulu Remote** (Companion) | <https://testflight.apple.com/join/uZz9NZz4> | iOS / Watch Companion | Scan the TV QR code to pair (works with both tvOS and Android TV browsers). Features a MacBook-style multi-touch trackpad, playback progress sync, and AI translation synergy ([Open Source Repo](https://github.com/never88gone/HSBRemoteBrowserTV)). |
 
 > 💡 **Which one should I choose?** Install **糖葫芦Browser (Custom Engine)** if you need **CCTV Live, iQIYI, Migu Video**, or other MSE video sites; keep **糖葫芦浏览器 (System Engine)** if you prefer lower memory usage on older devices. Both apps can be installed side by side on Apple TV.
@@ -159,22 +159,26 @@ Currently known bugs that cannot be resolved in the short term:
 
 ### Memory Shortage Issues
 
-If the page displays a memory shortage error, here are the reasons and solutions:
+Behavior when memory exceeds the tvOS limit differs by engine:
+
+- **糖葫芦Browser (Custom Engine)**: Because the custom engine runs inside the app's main process, exceeding the system memory limit **causes the app to crash directly**.
+- **糖葫芦浏览器 (System Engine)**: Because the system web engine renders in a separate process, exceeding the limit only terminates the renderer, which **usually appears as a white screen or frequent page reloads**.
 
 **Reasons:**
 
 1. The latest Apple TV only has 4GB of memory, and older models have even less
 2. Apple's memory is shared between RAM and VRAM. With modern TVs being 4K, VRAM consumes a significant amount of memory
 3. tvOS 26's fluid glass effect consumes a lot of memory
-4. The actual memory available to apps is very limited. Browsers are memory-intensive, especially when simulating a desktop environment. When webpages recognize the device as a desktop, memory usage becomes even more aggressive. This issue cannot be resolved in the short term
-5. Neither the system-engine **糖葫芦浏览器** nor the custom-engine **糖葫芦Browser** forcefully closes other background apps when consuming memory; if other apps take up too much memory, users need to close them manually. The custom-engine edition supports more modern web features and therefore uses more memory than the system-engine edition
+4. The actual memory available to apps is very limited. Browsers are memory-intensive, especially when simulating a desktop environment. When webpages recognize the device as a desktop, memory usage becomes even more aggressive. This issue cannot be fully resolved in the short term
+5. Neither the system-engine **糖葫芦浏览器** nor the custom-engine **糖葫芦Browser** forcefully closes other background apps when consuming memory; if other apps take up too much memory, pages may crash or turn white, and users need to close them manually. The custom-engine edition supports more modern web features and therefore uses more memory than the system-engine edition
 
 **Solutions:**
 
 1. Close other background applications
 2. Restart the device
 3. Disable the dynamic glass effect in tvOS 26 settings for Apple TV
-4. Upgrade to a newer Apple TV model
+4. If non-MSE sites crash frequently, switch to the system engine (select WebKit in **糖葫芦Browser** settings, or use **糖葫芦浏览器**)
+5. Upgrade to a newer Apple TV model
 
 ## Release Notes
 

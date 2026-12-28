@@ -43,8 +43,8 @@ Deux éditions TestFlight du navigateur tvOS ainsi que l'application télécomma
 
 | Application | URL TestFlight | Moteur | Différences et cas d'usage |
 | :--- | :--- | :--- | :--- |
-| **糖葫芦Browser** (Recommandé) | <https://testflight.apple.com/join/8Q5QZA5s> | **Moteur maison (propriétaire)** | Basé sur notre moteur de navigateur développé en interne avec prise en charge de MSE et WASM. Permet de lire **iQIYI, CCTV Live, Migu Video** et d'autres sites de streaming MSE directement sur Apple TV. Plus complet, mais taille d'application et consommation mémoire plus élevées. |
-| **糖葫芦浏览器** | <https://testflight.apple.com/join/WpRhUUyp> | **Moteur web système** | Utilise le moteur web intégré à tvOS. Léger, faible empreinte mémoire et large compatibilité `tvOS 15.6+`. Idéal pour **Douyin, Tencent Video, Youku, Bilibili, TikTok, YouTube**, etc., mais ne peut pas lire les flux MSE en raison des limitations de tvOS. |
+| **糖葫芦Browser** (Recommandé) | <https://testflight.apple.com/join/8Q5QZA5s> | **Moteur maison (propriétaire)** | Basé sur notre moteur de navigateur développé en interne avec prise en charge de MSE et WASM. Permet de lire **iQIYI, CCTV Live, Migu Video** et d'autres sites de streaming MSE directement sur Apple TV. Plus complet, mais taille d'application et consommation mémoire plus élevées (**plante directement en cas de dépassement mémoire**). |
+| **糖葫芦浏览器** | <https://testflight.apple.com/join/WpRhUUyp> | **Moteur web système** | Utilise le moteur web intégré à tvOS. Léger, faible empreinte mémoire et large compatibilité `tvOS 15.6+`. Idéal pour **Douyin, Tencent Video, Youku, Bilibili, TikTok, YouTube**, etc. (**affiche un écran blanc ou recharge en cas de dépassement mémoire**), mais ne peut pas lire les flux MSE en raison des limitations de tvOS. |
 | **Télécommande Tanghulu** (Compagnon) | <https://testflight.apple.com/join/uZz9NZz4> | Compagnon iOS / Watch | Scannez le code QR sur la TV pour appairer (compatible avec les navigateurs tvOS et Android TV). Offre un pavé tactile multi-touch façon MacBook, la synchronisation de la progression et la traduction IA ([Dépôt open source](https://github.com/never88gone/HSBRemoteBrowserTV)). |
 
 > 💡 **Lequel choisir ?** Installez **糖葫芦Browser (Moteur maison)** si vous avez besoin de **CCTV Live, iQIYI, Migu Video** ou d'autres sites MSE ; conservez **糖葫芦浏览器 (Moteur système)** si vous privilégiez une faible consommation mémoire sur des appareils plus anciens. Les deux applications peuvent être installées côte à côte sur Apple TV.
@@ -160,14 +160,17 @@ Bugs connus impossibles à résoudre à court terme :
 
 ### Problèmes de Mémoire
 
-Si la page affiche une erreur de mémoire insuffisante, voici les raisons et les solutions :
+Le comportement en cas de dépassement de la limite mémoire sur tvOS diffère selon le moteur :
+
+- **糖葫芦Browser (moteur maison)** : s'exécutant dans le processus principal de l'app, un dépassement de mémoire **provoque la fermeture brutale (crash) de l'application**.
+- **糖葫芦浏览器 (moteur système)** : le rendu s'effectuant dans un processus séparé, un manque de mémoire se traduit généralement par **un écran blanc ou des actualisations fréquentes**.
 
 **Raisons :**
 
 1. L'Apple TV la plus récente ne possède que 4 Go de mémoire.
 2. La mémoire est partagée entre la RAM et la VRAM, qui consomme beaucoup pour l'affichage 4K.
 3. L'effet visuel en verre de tvOS 26 consomme beaucoup.
-4. Les navigateurs sont très gourmands en mémoire, en particulier en version "ordinateur de bureau".
+4. Les navigateurs sont très gourmands en mémoire, en particulier en version "ordinateur de bureau". Le moteur maison consomme plus de mémoire que le moteur système.
 5. L'application ne force pas la fermeture d'autres apps.
 
 **Solutions :**
@@ -175,7 +178,8 @@ Si la page affiche une erreur de mémoire insuffisante, voici les raisons et les
 1. Fermer d'autres applications en arrière-plan
 2. Redémarrer l'appareil
 3. Désactiver les effets de verre dynamiques dans tvOS 26
-4. Migrer vers une Apple TV plus récente
+4. Pour les sites non-MSE, basculer vers le moteur système (WebKit dans les réglages de **糖葫芦Browser** ou utiliser **糖葫芦浏览器**)
+5. Migrer vers une Apple TV plus récente
 
 ## Notes de Version
 
