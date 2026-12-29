@@ -3,6 +3,8 @@
 [![TestFlight Tanghulu Browser](https://img.shields.io/badge/TestFlight-Tanghulu%20Browser%20%28Moteur%20Maison%29-FF6B35?logo=apple&logoColor=white)](https://testflight.apple.com/join/8Q5QZA5s)
 [![TestFlight Moteur Système](https://img.shields.io/badge/TestFlight-Édition%20Moteur%20Système-blue?logo=apple&logoColor=white)](https://testflight.apple.com/join/WpRhUUyp)
 [![TestFlight Télécommande](https://img.shields.io/badge/TestFlight-Télécommande%20%28iOS%2FWatch%29-green?logo=apple&logoColor=white)](https://testflight.apple.com/join/uZz9NZz4)
+[![App Store Tanghulu Cast](https://img.shields.io/badge/App%20Store-Tanghulu%20Cast-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6756602456)
+[![App Store Tanghulu TV](https://img.shields.io/badge/App%20Store-Tanghulu%20TV-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6757523851)
 [![Platform](https://img.shields.io/badge/Plateforme-tvOS%20%7C%20Android%20TV-lightgrey?logo=apple)](https://developer.apple.com/tvos/)
 [![License](https://img.shields.io/badge/Licence-Source%20Fermée-red)](https://github.com/never88gone/HSBTVBrowser)
 [![Telegram](https://img.shields.io/badge/Telegram-Rejoindre-blue?logo=telegram)](https://t.me/tanghulutvos)
@@ -48,6 +50,17 @@ Deux éditions TestFlight du navigateur tvOS ainsi que l'application télécomma
 | **Télécommande Tanghulu** (Compagnon) | <https://testflight.apple.com/join/uZz9NZz4> | Compagnon iOS / Watch | Scannez le code QR sur la TV pour appairer (compatible avec les navigateurs tvOS et Android TV). Offre un pavé tactile multi-touch façon MacBook, la synchronisation de la progression et la traduction IA ([Dépôt open source](https://github.com/never88gone/HSBRemoteBrowserTV)). |
 
 > 💡 **Lequel choisir ?** Installez **糖葫芦Browser (Moteur maison)** si vous avez besoin de **CCTV Live, iQIYI, Migu Video** ou d'autres sites MSE ; conservez **糖葫芦浏览器 (Moteur système)** si vous privilégiez une faible consommation mémoire sur des appareils plus anciens. Les deux applications peuvent être installées côte à côte sur Apple TV.
+
+---
+
+## 📱 Éditions App Store (Sans expiration de 90 jours)
+
+En complément des versions gratuites TestFlight, nous publions des applications officielles pour tvOS sur l'App Store — **sans limite de 90 jours**, avec mises à jour automatiques et soutien direct au développement du projet :
+
+| Application | Lien App Store | Tarif | Usage principal |
+| :--- | :--- | :--- | :--- |
+| **糖葫芦投屏 (Tanghulu Cast)** | <https://apps.apple.com/app/id6756602456> | Gratuit / **1,99 $/an** | Récepteur **DLNA & HTTP sans fil** pour Apple TV : scannez un QR code depuis votre téléphone pour diffuser des flux sur grand écran ([Dépôt](https://github.com/never88gone/HSBTVGithubAppStore)). |
+| **糖葫芦TV (Tanghulu TV)** | <https://apps.apple.com/app/id6757523851> | **4,99 $ Achat unique** | Lecteur **IPTV / M3U / EPG** haute performance pour tvOS : filtre les liens morts en quelques millisecondes avec guide EPG complet. |
 
 ## Instructions d'Utilisation
 
@@ -180,6 +193,12 @@ Le comportement en cas de dépassement de la limite mémoire sur tvOS diffère s
 3. Désactiver les effets de verre dynamiques dans tvOS 26
 4. Pour les sites non-MSE, basculer vers le moteur système (WebKit dans les réglages de **糖葫芦Browser** ou utiliser **糖葫芦浏览器**)
 5. Migrer vers une Apple TV plus récente
+
+## FAQ
+
+### Q1 : Quelle est la différence entre TestFlight et les versions App Store ?
+* **TestFlight** propose les fonctionnalités expérimentales complètes du navigateur mais expire tous les 90 jours selon les règles d'Apple.
+* **L'App Store** ([Tanghulu Cast](https://apps.apple.com/app/id6756602456) et [Tanghulu TV](https://apps.apple.com/app/id6757523851)) n'expire jamais, se met à jour automatiquement et se concentre respectivement sur la diffusion sans fil DLNA/HTTP et la lecture IPTV/M3U.
 
 ## Notes de Version
 

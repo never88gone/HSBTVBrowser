@@ -3,6 +3,8 @@
 [![TestFlight 糖葫芦Browser](https://img.shields.io/badge/TestFlight-糖葫芦Browser_(自研内核)-FF6B35?logo=apple&logoColor=white)](https://testflight.apple.com/join/8Q5QZA5s)
 [![TestFlight 糖葫芦浏览器](https://img.shields.io/badge/TestFlight-糖葫芦浏览器_(系统内核)-blue?logo=apple&logoColor=white)](https://testflight.apple.com/join/WpRhUUyp)
 [![TestFlight 糖葫芦遥控器](https://img.shields.io/badge/TestFlight-糖葫芦遥控器_(iOS%2FWatch)-green?logo=apple&logoColor=white)](https://testflight.apple.com/join/uZz9NZz4)
+[![App Store 糖葫芦投屏](https://img.shields.io/badge/App%20Store-糖葫芦投屏-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6756602456)
+[![App Store 糖葫芦TV](https://img.shields.io/badge/App%20Store-糖葫芦TV-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6757523851)
 [![Platform](https://img.shields.io/badge/平台-tvOS%20%7C%20Android%20TV-lightgrey?logo=apple)](https://developer.apple.com/tvos/)
 [![License](https://img.shields.io/badge/协议-闭源-red)](https://github.com/never88gone/HSBTVBrowser)
 [![Telegram](https://img.shields.io/badge/Telegram-加入群组-blue?logo=telegram)](https://t.me/tanghulutvos)
@@ -47,6 +49,17 @@
 | **糖葫芦遥控器**（配套） | https://testflight.apple.com/join/uZz9NZz4 | iOS / Watch 伴侣 | 扫码即可配对连接电视端（同时支持 tvOS 与 Android TV 浏览器），提供 MacBook 式多指触控板、播放进度同步与 AI 翻译协同（[开源仓库](https://github.com/never88gone/HSBRemoteBrowserTV)）。 |
 
 > 💡 **如何选择**：如果需要看 **CCTV 央视网直播、爱奇艺、咪咕视频** 等网页视频，请优先安装 **糖葫芦Browser（自研内核版）**；如果设备较老或希望更省内存、更稳定轻量，可继续使用 **糖葫芦浏览器（系统内核版）**。两个版本可以同时安装在 Apple TV 上。
+
+---
+
+## 📱 App Store 正式版（免 TestFlight 90 天过期）
+
+除了免费的 TestFlight 测试版本外，我们在 App Store 正式上架了同生态的 tvOS 大屏工具，**无需担心 90 天测试过期重装**，欢迎在 App Store 下载使用并支持本项目持续开发：
+
+| 应用名称 | App Store 地址 | 授权方式 | 核心定位与适用场景 |
+| :--- | :--- | :--- | :--- |
+| **糖葫芦投屏** | <https://apps.apple.com/app/id6756602456> | 免费下载 / **$1.99/年** | 专为 Apple TV 打造的 **DLNA / HTTP 无线投屏接收端**：支持手机扫码推送视频链接、局域网投屏与大屏硬件加速播放（[详情仓库](https://github.com/never88gone/HSBTVGithubAppStore)）。 |
+| **糖葫芦TV** | <https://apps.apple.com/app/id6757523851> | **$4.99 一次买断** | 专为 tvOS 打造的 **IPTV / M3U / EPG 电视播放器**：内置毫秒级死链智能检测与过滤引擎，秒开播放、支持远程/本地 EPG 节目指南与遥控器深度适配。 |
 
 ## 操作说明
 
@@ -179,6 +192,20 @@ App 的相关设置会显示在这里。
 3. 在 tvOS 26 的设置中关闭 Apple TV 的动态玻璃效果
 4. 浏览非 MSE 站点若频繁闪退，可切换使用系统内核（在【糖葫芦Browser】设置中切换为 WebKit，或改用【糖葫芦浏览器】）
 5. 升级到新款 Apple TV
+
+## 常见问题 (FAQ)
+
+### Q1：如何在 Apple TV 上看网页视频（Bilibili、抖音、YouTube、爱奇艺、CCTV 直播等）？
+1. 在 Apple TV 上通过上方的 **TestFlight** 链接安装 **糖葫芦Browser（自研内核）** 或 **糖葫芦浏览器（系统内核）**。
+2. 遇到 **爱奇艺、CCTV 央视网直播、咪咕视频** 等依赖 MSE 的网站时，请使用 **糖葫芦Browser（自研内核）**；日常看抖音、Bilibili、YouTube、TikTok 等站点，系统内核版更轻量省内存。
+3. 配合手机端或 Apple Watch 端的 **糖葫芦遥控器**（[开源地址](https://github.com/never88gone/HSBRemoteBrowserTV)），可以实现 MacBook 触控板级操作与快速输入网址。
+
+### Q2：TestFlight 版本和 App Store 正式版（糖葫芦投屏 / 糖葫芦TV）有什么区别？
+* **TestFlight 版** 提供完整的实验性浏览器功能，每 90 天需更新一次测试版。
+* **App Store 正式版**（[糖葫芦投屏](https://apps.apple.com/app/id6756602456) / [糖葫芦TV](https://apps.apple.com/app/id6757523851)）永久稳定上架、支持后台自动更新，分别专注于大屏无线投屏接收与 IPTV/M3U 高性能直播播放；购买正式版也能直接支持开发者持续维护整个开源及 tvOS 生态。
+
+### Q3：为什么有时打开 App 首页显示的是一个时钟？
+这是针对 tvOS 商店环境的兼容交互设计。当首页显示全屏时钟时，只需**双击遥控器上的【播放/暂停】按钮**即可进入操作首页。
 
 ## 更新日志
 

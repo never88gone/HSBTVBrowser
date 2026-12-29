@@ -3,6 +3,8 @@
 [![TestFlight 糖葫芦Browser](https://img.shields.io/badge/TestFlight-糖葫芦Browser_%28자체%20엔진%29-FF6B35?logo=apple&logoColor=white)](https://testflight.apple.com/join/8Q5QZA5s)
 [![TestFlight 糖葫芦浏览器](https://img.shields.io/badge/TestFlight-糖葫芦浏览器_%28시스템%20엔진%29-blue?logo=apple&logoColor=white)](https://testflight.apple.com/join/WpRhUUyp)
 [![TestFlight 탕후루 리모컨](https://img.shields.io/badge/TestFlight-리모컨_%28iOS%2FWatch%29-green?logo=apple&logoColor=white)](https://testflight.apple.com/join/uZz9NZz4)
+[![App Store 糖葫芦投屏](https://img.shields.io/badge/App%20Store-糖葫芦投屏-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6756602456)
+[![App Store 糖葫芦TV](https://img.shields.io/badge/App%20Store-糖葫芦TV-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6757523851)
 [![Platform](https://img.shields.io/badge/플랫폼-tvOS%20%7C%20Android%20TV-lightgrey?logo=apple)](https://developer.apple.com/tvos/)
 [![License](https://img.shields.io/badge/라이선스-클로즈드%20소스-red)](https://github.com/never88gone/HSBTVBrowser)
 [![Telegram](https://img.shields.io/badge/Telegram-그룹%20참여-blue?logo=telegram)](https://t.me/tanghulutvos)
@@ -48,6 +50,17 @@
 | **탕후루 리모컨** (연동 앱) | <https://testflight.apple.com/join/uZz9NZz4> | iOS / Watch 컴패니언 | TV의 QR 코드를 스캔하여 페어링합니다(tvOS 및 Android TV 브라우저 동시 지원). MacBook 스타일 멀티터치 트랙패드, 재생 진행률 동기화 및 AI 번역 연동을 제공합니다([오픈소스 저장소](https://github.com/never88gone/HSBRemoteBrowserTV)). |
 
 > 💡 **선택 가이드**: **CCTV 라이브, iQIYI, Migu Video** 등 MSE 기반 영상을 시청하려면 **糖葫芦Browser(자체 엔진 버전)**를 설치하세요. 구형 기기나 더 가볍고 낮은 메모리 사용량을 원하시면 **糖葫芦浏览器(시스템 엔진 버전)**를 계속 사용하실 수 있습니다. 두 앱은 Apple TV에 동시에 설치할 수 있습니다.
+
+---
+
+## 📱 App Store 정식 버전 (TestFlight 90일 만료 없음)
+
+무료 TestFlight 베타 버전 외에도 App Store에 공식 tvOS 앱을 출시했습니다. **90일 만료 없이 자동 업데이트를 지원**하며 프로젝트의 지속적인 개발을 후원하실 수 있습니다:
+
+| 앱 이름 | App Store URL | 가격 | 주요 특징 및 추천 용도 |
+| :--- | :--- | :--- | :--- |
+| **糖葫芦投屏 (Tanghulu Cast)** | <https://apps.apple.com/app/id6756602456> | 무료 / **$1.99/년** | Apple TV용 **DLNA / HTTP 무선 캐스팅 수신기**: 휴대폰으로 QR 코드를 스캔해 웹 영상 및 로컬 미디어를 대화면으로 전송합니다([저장소](https://github.com/never88gone/HSBTVGithubAppStore)). |
+| **糖葫芦TV (Tanghulu TV)** | <https://apps.apple.com/app/id6757523851> | **$4.99 평생 소장** | tvOS용 고성능 **IPTV / M3U / EPG 플레이어**: 밀리초 단위로 죽은 링크를 자동 필터링하여 즉시 재생하며, EPG 편성표와 리모컨 조작을 완벽 지원합니다. |
 
 ## 조작 방법
 
@@ -180,6 +193,12 @@ tvOS 메모리 한도를 초과할 때의 동작은 엔진에 따라 다릅니�
 3. tvOS 26 설정에서 시각효과 축소
 4. 비 MSE 사이트에서 강제 종료가 잦으면 시스템 엔진으로 전환(**糖葫芦Browser** 설정에서 WebKit 선택 또는 **糖葫芦浏览器** 사용)
 5. 신형 Apple TV 업그레이드 고려
+
+## 자주 묻는 질문 (FAQ)
+
+### Q1: TestFlight 버전과 App Store 정식 버전의 차이는 무엇인가요?
+* **TestFlight 버전**은 실험적 전체 브라우저 기능을 제공하지만 Apple 정책상 90일마다 베타 갱신이 필요합니다.
+* **App Store 정식 버전**([糖葫芦投屏](https://apps.apple.com/app/id6756602456) / [糖葫芦TV](https://apps.apple.com/app/id6757523851))은 만료 기한 없이 자동 업데이트를 지원하며 각각 무선 캐스팅과 고속 IPTV/M3U 재생에 최적화되어 있습니다.
 
 ## 릴리즈 노트
 

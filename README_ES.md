@@ -3,6 +3,8 @@
 [![TestFlight Tanghulu Browser](https://img.shields.io/badge/TestFlight-Tanghulu%20Browser%20%28Motor%20Propio%29-FF6B35?logo=apple&logoColor=white)](https://testflight.apple.com/join/8Q5QZA5s)
 [![TestFlight Motor del Sistema](https://img.shields.io/badge/TestFlight-Motor%20del%20Sistema-blue?logo=apple&logoColor=white)](https://testflight.apple.com/join/WpRhUUyp)
 [![TestFlight Control Remoto](https://img.shields.io/badge/TestFlight-Control%20Remoto%20%28iOS%2FWatch%29-green?logo=apple&logoColor=white)](https://testflight.apple.com/join/uZz9NZz4)
+[![App Store Tanghulu Cast](https://img.shields.io/badge/App%20Store-Tanghulu%20Cast-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6756602456)
+[![App Store Tanghulu TV](https://img.shields.io/badge/App%20Store-Tanghulu%20TV-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6757523851)
 [![Platform](https://img.shields.io/badge/Plataforma-tvOS%20%7C%20Android%20TV-lightgrey?logo=apple)](https://developer.apple.com/tvos/)
 [![License](https://img.shields.io/badge/Licencia-Código%20Cerrado-red)](https://github.com/never88gone/HSBTVBrowser)
 [![Telegram](https://img.shields.io/badge/Telegram-Unirse-blue?logo=telegram)](https://t.me/tanghulutvos)
@@ -48,6 +50,17 @@ Actualmente están disponibles dos ediciones TestFlight del navegador para tvOS 
 | **Control Remoto Tanghulu** (Complemento) | <https://testflight.apple.com/join/uZz9NZz4> | Complemento iOS / Watch | Escanea el código QR del televisor para emparejar (compatible con navegadores tvOS y Android TV). Incluye panel táctil multitáctil estilo MacBook, sincronización de progreso y traducción IA ([Repositorio de código abierto](https://github.com/never88gone/HSBRemoteBrowserTV)). |
 
 > 💡 **¿Cuál elegir?** Instala **糖葫芦Browser (Motor propio)** si necesitas ver **CCTV en vivo, iQIYI, Migu Video** u otros sitios MSE; mantén **糖葫芦浏览器 (Motor del sistema)** si prefieres un menor consumo de memoria en dispositivos más antiguos. Ambas aplicaciones pueden instalarse juntas en Apple TV.
+
+---
+
+## 📱 Versiones en App Store (Sin caducidad de 90 días)
+
+Además de las compilaciones gratuitas en TestFlight, publicamos aplicaciones oficiales para tvOS en la App Store, **sin límite de 90 días**, con actualizaciones automáticas y apoyo directo al desarrollo del proyecto:
+
+| Aplicación | Enlace App Store | Precio | Enfoque y uso principal |
+| :--- | :--- | :--- | :--- |
+| **糖葫芦投屏 (Tanghulu Cast)** | <https://apps.apple.com/app/id6756602456> | Gratis / **$1.99/año** | Receptor universal **DLNA y HTTP** para Apple TV: escanea un código QR desde el móvil para enviar videos o enlaces a la pantalla grande ([Repositorio](https://github.com/never88gone/HSBTVGithubAppStore)). |
+| **糖葫芦TV (Tanghulu TV)** | <https://apps.apple.com/app/id6757523851> | **$4.99 Pago único** | Reproductor **IPTV / M3U / EPG** de alto rendimiento para tvOS: filtra enlaces caídos en milisegundos e incluye soporte completo de guía EPG y control remoto. |
 
 ## Instrucciones de Uso
 
@@ -177,6 +190,12 @@ El comportamiento al superar el límite de memoria de tvOS varía según el moto
 3. Desactiva el efecto de vidrio dinámico en los ajustes de tvOS 26.
 4. Para sitios sin MSE, cambia al motor del sistema (WebKit en los ajustes de **糖葫芦Browser** o usa **糖葫芦浏览器**).
 5. Actualiza a un modelo más reciente de Apple TV.
+
+## Preguntas Frecuentes (FAQ)
+
+### P1: ¿Cuál es la diferencia entre TestFlight y las versiones de App Store?
+* **TestFlight** ofrece funciones experimentales completas de navegador, pero caduca cada 90 días según las normas de Apple.
+* **App Store** ([Tanghulu Cast](https://apps.apple.com/app/id6756602456) y [Tanghulu TV](https://apps.apple.com/app/id6757523851)) no caduca, recibe actualizaciones automáticas y se especializa en envío inalámbrico DLNA/HTTP y reproducción IPTV/M3U respectivamente.
 
 ## Registro de Cambios
 

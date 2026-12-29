@@ -3,6 +3,8 @@
 [![TestFlight Tanghulu Browser](https://img.shields.io/badge/TestFlight-Tanghulu%20Browser%20%28Özel%20Motor%29-FF6B35?logo=apple&logoColor=white)](https://testflight.apple.com/join/8Q5QZA5s)
 [![TestFlight Sistem Motoru](https://img.shields.io/badge/TestFlight-Sistem%20Motoru%20Sürümü-blue?logo=apple&logoColor=white)](https://testflight.apple.com/join/WpRhUUyp)
 [![TestFlight Kumanda](https://img.shields.io/badge/TestFlight-Kumanda%20%28iOS%2FWatch%29-green?logo=apple&logoColor=white)](https://testflight.apple.com/join/uZz9NZz4)
+[![App Store Tanghulu Cast](https://img.shields.io/badge/App%20Store-Tanghulu%20Cast-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6756602456)
+[![App Store Tanghulu TV](https://img.shields.io/badge/App%20Store-Tanghulu%20TV-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6757523851)
 [![Platform](https://img.shields.io/badge/Platform-tvOS%20%7C%20Android%20TV-lightgrey?logo=apple)](https://developer.apple.com/tvos/)
 [![License](https://img.shields.io/badge/Lisans-Kapalı%20Kaynak-red)](https://github.com/never88gone/HSBTVBrowser)
 [![Telegram](https://img.shields.io/badge/Telegram-Gruba%20Katıl-blue?logo=telegram)](https://t.me/tanghulutvos)
@@ -48,6 +50,17 @@ Derin LLM entegrasyonları, cihaz içi yapay zeka uzaktan sinerjisi ve yeni nesi
 | **Tanghulu Kumanda** (Yardımcı) | <https://testflight.apple.com/join/uZz9NZz4> | iOS / Watch Yardımcı | TV'deki QR kodu tarayarak eşleştirin (hem tvOS hem de Android TV tarayıcılarını destekler). MacBook tarzı çoklu dokunmatik yüzey, oynatma ilerleme senkronizasyonu ve yapay zeka çeviri desteği sunar ([Açık Kaynak Depo](https://github.com/never88gone/HSBRemoteBrowserTV)). |
 
 > 💡 **Hangisini seçmeliyim?** **CCTV Canlı, iQIYI, Migu Video** veya diğer MSE video sitelerini izlemek için **糖葫芦Browser (Özel Motor)** sürümünü yükleyin; daha eski cihazlarda daha düşük bellek tüketimi istiyorsanız **糖葫芦浏览器 (Sistem Motoru)** sürümünü tercih edebilirsiniz. Her iki uygulama Apple TV'ye yan yana kurulabilir.
+
+---
+
+## 📱 App Store Sürümleri (90 Günlük Süre Sınırı Yok)
+
+Ücretsiz TestFlight sürümlerine ek olarak, App Store'da resmi tvOS uygulamalarımız da yayındadır—**90 günlük beta süresi dolmadan** otomatik güncellemeler alır ve projenin geliştirilmesine destek olabilirsiniz:
+
+| Uygulama | App Store Bağlantısı | Fiyat | Kullanım Alanı |
+| :--- | :--- | :--- | :--- |
+| **糖葫芦投屏 (Tanghulu Cast)** | <https://apps.apple.com/app/id6756602456> | Ücretsiz / **$1.99/yıl** | Apple TV için **DLNA ve HTTP kablosuz yayın alıcısı**: telefonunuzdan QR kod tarayarak videoları büyük ekrana aktarın ([Depo](https://github.com/never88gone/HSBTVGithubAppStore)). |
+| **糖葫芦TV (Tanghulu TV)** | <https://apps.apple.com/app/id6757523851> | **$4.99 Tek Seferlik** | tvOS için yüksek performanslı **IPTV / M3U / EPG oynatıcı**: bozuk bağlantıları milisaniyeler içinde eler ve tam EPG rehberi sunar. |
 
 ## Kullanım Talimatları
 
@@ -180,6 +193,12 @@ tvOS bellek sınırı aşıldığında davranış motora göre değişir:
 3. Apple TV için tvOS 26 ayarlarında dinamik cam efektini devre dışı bırakın
 4. MSE olmayan sitelerde çökme yaşanırsa sistem motoruna geçin (**糖葫芦Browser** ayarlarında WebKit seçin veya **糖葫芦浏览器** kullanın)
 5. Daha yeni bir Apple TV modeline yükseltin
+
+## Sıkça Sorulan Sorular (FAQ)
+
+### S1: TestFlight sürümleri ile App Store sürümleri arasındaki fark nedir?
+* **TestFlight sürümleri** tam deneysel tarayıcı özellikleri sunar ancak Apple kuralları gereği 90 günde bir yenilenmesi gerekir.
+* **App Store sürümleri** ([Tanghulu Cast](https://apps.apple.com/app/id6756602456) ve [Tanghulu TV](https://apps.apple.com/app/id6757523851)) süresizdir, otomatik güncellenir ve kablosuz DLNA/HTTP yayın ile yüksek hızlı IPTV/M3U oynatmaya odaklanır.
 
 ## Sürüm Notları
 

@@ -3,6 +3,8 @@
 [![TestFlight Tanghulu Browser](https://img.shields.io/badge/TestFlight-Tanghulu%20Browser%20(Custom%20Engine)-FF6B35?logo=apple&logoColor=white)](https://testflight.apple.com/join/8Q5QZA5s)
 [![TestFlight System Engine](https://img.shields.io/badge/TestFlight-System%20Engine%20Edition-blue?logo=apple&logoColor=white)](https://testflight.apple.com/join/WpRhUUyp)
 [![TestFlight Remote](https://img.shields.io/badge/TestFlight-Remote%20(iOS%2FWatch)-green?logo=apple&logoColor=white)](https://testflight.apple.com/join/uZz9NZz4)
+[![App Store Tanghulu Cast](https://img.shields.io/badge/App%20Store-Tanghulu%20Cast-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6756602456)
+[![App Store Tanghulu TV](https://img.shields.io/badge/App%20Store-Tanghulu%20TV-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6757523851)
 [![Platform](https://img.shields.io/badge/Platform-tvOS%20%7C%20Android%20TV-lightgrey?logo=apple)](https://developer.apple.com/tvos/)
 [![License](https://img.shields.io/badge/License-Closed%20Source-red)](https://github.com/never88gone/HSBTVBrowser)
 [![Telegram](https://img.shields.io/badge/Telegram-Join%20Chat-blue?logo=telegram)](https://t.me/tanghulutvos)
@@ -47,6 +49,17 @@ Two tvOS browser TestFlight editions and the companion remote app are currently 
 | **Tanghulu Remote** (Companion) | <https://testflight.apple.com/join/uZz9NZz4> | iOS / Watch Companion | Scan the TV QR code to pair (works with both tvOS and Android TV browsers). Features a MacBook-style multi-touch trackpad, playback progress sync, and AI translation synergy ([Open Source Repo](https://github.com/never88gone/HSBRemoteBrowserTV)). |
 
 > 💡 **Which one should I choose?** Install **糖葫芦Browser (Custom Engine)** if you need **CCTV Live, iQIYI, Migu Video**, or other MSE video sites; keep **糖葫芦浏览器 (System Engine)** if you prefer lower memory usage on older devices. Both apps can be installed side by side on Apple TV.
+
+---
+
+## 📱 App Store Releases (No 90-Day TestFlight Expiry)
+
+In addition to the free TestFlight builds, we also publish official tvOS companion apps on the App Store—no 90-day beta expiration, automatic updates, and a direct way to support ongoing development:
+
+| App | App Store Link | Pricing | Positioning & Best For |
+| :--- | :--- | :--- | :--- |
+| **糖葫芦投屏 (Tanghulu Cast)** | <https://apps.apple.com/app/id6756602456> | Free / **$1.99/yr** | Universal **DLNA & HTTP wireless casting receiver** for Apple TV: scan a QR code on your phone to push web or local media streams to the big screen ([Repo](https://github.com/never88gone/HSBTVGithubAppStore)). |
+| **糖葫芦TV (Tanghulu TV)** | <https://apps.apple.com/app/id6757523851> | **$4.99 One-time** | High-performance **IPTV / M3U / EPG player** for tvOS: scans M3U/M3U8 playlists in milliseconds to filter out dead links, supports remote/local EPG guides, and pairs seamlessly with the Apple TV Remote. |
 
 ## Operation Instructions
 
@@ -179,6 +192,20 @@ Behavior when memory exceeds the tvOS limit differs by engine:
 3. Disable the dynamic glass effect in tvOS 26 settings for Apple TV
 4. If non-MSE sites crash frequently, switch to the system engine (select WebKit in **糖葫芦Browser** settings, or use **糖葫芦浏览器**)
 5. Upgrade to a newer Apple TV model
+
+## FAQ
+
+### Q1: How can I watch web videos (YouTube, TikTok, Bilibili, Douyin, CCTV Live) on Apple TV?
+1. Install **糖葫芦Browser (Custom Engine)** or **糖葫芦浏览器 (System Engine)** from the TestFlight links above.
+2. Use **糖葫芦Browser (Custom Engine)** for MSE-heavy streaming sites (such as iQIYI, CCTV Live, or Migu Video), or **System Engine** for lighter memory usage on YouTube, TikTok, Douyin, and Bilibili.
+3. Pair with **Tanghulu Remote** on iPhone or Apple Watch ([Open Source Repo](https://github.com/never88gone/HSBRemoteBrowserTV)) for trackpad gestures and fast URL entry.
+
+### Q2: What is the difference between the TestFlight editions and the App Store editions?
+* **TestFlight editions** provide full experimental browser capabilities for beta testers and expire every 90 days per Apple TestFlight rules.
+* **App Store editions** ([Tanghulu Cast](https://apps.apple.com/app/id6756602456) and [Tanghulu TV](https://apps.apple.com/app/id6757523851)) never expire, receive automatic App Store updates, focus on wireless DLNA/HTTP casting and high-speed M3U/EPG IPTV playback respectively, and directly fund continued development of this ecosystem.
+
+### Q3: Why does the home screen sometimes display a clock?
+For compatibility with tvOS storefront guidelines, the app may display a clock screen on launch. Simply **double-click the [Play/Pause] button** on your Apple TV remote to enter the main workspace.
 
 ## Release Notes
 
